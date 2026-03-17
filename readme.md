@@ -50,6 +50,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 * [Cline](https://github.com/cline/cline) - AI-powered code assistant.
 * [OpenCode](https://opencode.ai/) - AI coding agent built for the terminal.
 * [Kodus](https://kodus.io/) - Open-source AI code-review tool.
+* [ORCH](https://github.com/oxgeneral/ORCH) - CLI runtime for orchestrating AI agent teams. Coordinates Claude Code, OpenCode, Codex, and Cursor with a formal state machine, auto-retry, inter-agent messaging, and live TUI dashboard. npm install -g @oxgeneral/orch
 
 ## IDEs & Code Editors
 
